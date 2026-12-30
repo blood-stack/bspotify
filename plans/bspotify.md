@@ -6,7 +6,7 @@ Build a private listening history from Spotify playback and user-supplied export
 
 The approved preparation milestone initializes Git, saves this contract and the [one-card prompt](../prompts/bspotify-card.md), and migrates the shared skill to `$blood-app` in linux-config. No workers launch during preparation. The future product milestones below are independently checkable. A card is not proof of a shipped capability.
 
-- [x] Start from an empty folder on local `main`. No pre-existing files, Git history or configured remote. Preserve that local scope.
+- [x] Start from an empty folder on local `main`. No pre-existing files, Git history or configured remote. The later [publication approval](github-publish.md) covers main only.
 - [x] Verify pins and original CSV shape. Record ownership, dependency order, acceptance gates and rollback.
 - [x] Supply the linked worker prompt for `opendesign/deepseek-v4.1-flash-eco`.
 - [x] Rename the skill, retain the rewrite workflow and bootstrap, apply the new source and archive the old copy after comparison.
@@ -181,7 +181,7 @@ Use `handoff-sa plans/bspotify.md JOB --dir DIR` with the exact job name below. 
 | http-pairing · reader | Identify the minimal pinned Blood HTTP server path for a bounded loopback request and device-scoped pairing. | No files. Read pinned HTTP sources from main as below. | All writes, including plan edits, staging and commits. | `git -C ~/coding/blood/official/blood-code show v0.0.25:pkg/http/README.md`. Cite handler and size-limit APIs, source lines and a negative authentication test. No live requests. |
 | android-bridge · reader | Check the pinned JNI interface and installed Android build prerequisites for ARM64. Identify which lifecycle and transport calls require framework bindings. | No files. Read pinned JNI sources and SDK tool inventory from main. | All writes, including plan edits, staging and commits. No device interaction. | `git -C ~/coding/blood/official/blood-code show v0.0.25:pkg/jni/README.md`. Cite ABI entry points and lines, tool availability and unresolved packaging risks. No phone claims. |
 
-The coordinator verifies each result, retries a failed job once and integrates one writer at a time. Verify the worktree diff and exact checks before fast-forwarding, then rerun the full gates on main. Record the worker SHA, tests and risks here. Remove only finished, clean worker worktrees. Continue ready cards in order with a fresh worker and an explicit ownership brief for each. The phone gate is real. Stop dependent implementation if no authorized device is available. The local repository has no configured upstream.
+The coordinator verifies each result, retries a failed job once and integrates one writer at a time. Verify the worktree diff and exact checks before fast-forwarding, then rerun the full gates on main. Record the worker SHA, tests and risks here. Remove only finished, clean worker worktrees. Continue ready cards in order with a fresh worker and an explicit ownership brief for each. The phone gate is real. Stop dependent implementation if no authorized device is available. At first dispatch the local repository had no configured upstream. Main now tracks the public blood-stack/bspotify repository.
 
 ## First dispatch verification, 2026-12-30
 
