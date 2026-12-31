@@ -34,7 +34,7 @@ The two listening intervals add up to **4 + 3 seconds**. Sending the same five e
 | Blood 0.0.25 | Share one set of timing and replay rules across the phone, server and future desktop clients. |
 | SQLite | Keep unsent events on the phone and acknowledge each event only after a durable write. |
 | Tailscale HTTPS | Let the phone reach a private server on mobile data without exposing a public endpoint. |
-| PoraUI 0.3.0 | One Blood component, theme and chart set for the terminal, desktop and browser views. |
+| PoraUI 0.3.0 | One Blood component, theme and chart set for the native (CLI and desktop) and browser views. |
 
 The single Blood service owns the database; writes serialize through one queue, readers use bounded queries, and no second writer is allowed. CLI clients use the local service while it runs. Production binds to loopback behind Tailscale Serve, never Funnel, and requires authentication even on the tailnet.
 
